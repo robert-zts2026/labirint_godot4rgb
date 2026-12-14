@@ -1,0 +1,51 @@
+UPUTE - LABIRINT (Godot 4.7)
+
+POKRETANJE
+1. Raspakiraj ZIP.
+2. U Godotu odaberi Import, pronađi datoteku project.godot i otvori projekt.
+3. Pritisni F5. Na izborniku odaberi Labirint 1 ili 2.
+
+KAKO SE IGRA
+- Kretanje: WASD ili strelice. Esc vraća na izbornik.
+- Skupi 20 novčića. Tada izlaz (vrata) zasvijetli. Uđi u njega.
+- Imaš 4 života.
+
+ZNAKOVI U LABIRINTU (jedan znak = jedno polje)
+L  lijevi blok zida
+S  srednji blok zida
+D  desni blok zida
+.  prazan put
+N  novčić
+P  početak igrača (točno jedan)
+X  izlaz (točno jedan)
+1  crveni neprijatelj (stalno lovi)
+2  plavi neprijatelj (pokušava te presresti)
+3  zeleni neprijatelj (često luta)
+
+KAKO PROMIJENITI LABIRINT
+1. Otvori labirinti/labirint1.txt ili labirint2.txt (Notepad ili Godot).
+2. Zid dodaj upisom L, S ili D. Zid ukloni upisom točke.
+3. Vodoravni niz zida piši ovako: LSSSD. Okomiti i samostalni blokovi: S.
+4. Znakove ZAMJENJUJ, nemoj umetati nove, da redci ostanu jednako dugi.
+5. Vanjski rub neka ostane zid.
+6. Spremi datoteku i ponovno pokreni igru.
+
+KAKO PROMIJENITI RASPORED NOVČIĆA
+- Da premjestiš novčić: na starom mjestu upiši točku, a na novom N.
+- Ostavi točno 20 slova N. Ako ih je manje, treba skupiti sve.
+  Ako ih je više, dovoljno je skupiti 20.
+- Svaki novčić i izlaz moraju biti dostupni (ne smiju biti zatvoreni zidom).
+
+PRIMJER (maleni labirint)
+LSSSSSD
+SP.N.NS
+S.LSD.S
+SN..1XS
+LSSSSSD
+
+SLIKE (mapa slike, sve 64x64)
+Možeš ih nacrtati po svom, ali zadrži ista imena i veličinu.
+
+IZVOZ IGRE (Export)
+U postavkama izvoza, kartica Resources, u polje za filtriranje datoteka
+koje nisu resursi upiši: *.txt   (inače labirinti neće biti u igri).
